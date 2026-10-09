@@ -1,2 +1,2 @@
 hi
-Welcome to git
+Welcome to git lab
